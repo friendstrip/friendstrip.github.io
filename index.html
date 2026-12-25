@@ -6,10 +6,11 @@
 <meta name="robots" content="noindex">
 <title>Shell yeah, Pattaya! Thinzar, Ki Shar & Brownie</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Gochi+Hand&family=Shrikhand&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Mali:wght@600;700&family=Shrikhand&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--ink:#17324d;--sea:#14b8c4;--deep:#08707f;--pink:#ff5d7d;--hot:#c92350;--sun:#ffd23f;--lilac:#cdb0ff;--cream:#fff6e0;--sand:#ffe0a0;--mint:#b8f2dc}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font:500 17.5px/1.45 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
 h1,h2{font-family:Shrikhand,"Baloo 2",serif;font-weight:400;line-height:1.02;text-wrap:balance}
@@ -20,7 +21,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .w{max-width:1160px;margin:0 auto;padding:0 20px}
 section{position:relative;padding:64px 0 90px}
 .lead{max-width:56ch;margin-bottom:28px}
-.hand{font-family:"Gochi Hand",cursive}
+.hand{font-family:Mali,"Baloo 2",cursive;font-weight:700;letter-spacing:-.01em}
 .sticker{position:absolute;pointer-events:none}
 /* wavy top edge for each section */
 .wave{position:absolute;left:0;right:0;top:-27px;height:28px;background:var(--c);--m:radial-gradient(circle at 50% 100%,#000 69%,#0000 71%) 0 0/56px 28px repeat-x;-webkit-mask:var(--m);mask:var(--m)}
@@ -28,7 +29,7 @@ section{position:relative;padding:64px 0 90px}
 .hero{position:relative;padding:0 0 330px;background:linear-gradient(#ff8fa8,#ffb27a 38%,#ffe08a 66%);overflow:hidden}
 .hero .w{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;padding-top:54px}
 .hero h1{font-size:clamp(58px,8vw,108px);color:#fff;text-shadow:0 4px 0 var(--hot),0 9px 0 rgba(23,50,77,.22);transform:rotate(-4deg);line-height:.92}
-.names{font-size:clamp(25px,3vw,34px);line-height:1.1;margin:26px 0 14px}
+.names{font-size:clamp(21px,2.5vw,30px);line-height:1.3;margin:26px 0 14px}
 .count{display:inline-block;background:var(--ink);color:#fff;border-radius:18px;padding:9px 18px;font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
 .scene{position:absolute;left:0;bottom:0;width:100%;height:330px;z-index:1}
 .sun{position:absolute;right:11%;top:-10px;width:min(560px,85vw);z-index:0}
@@ -39,8 +40,8 @@ section{position:relative;padding:64px 0 90px}
 .pol:hover{transform:rotate(0) translateY(-6px) scale(1.06);z-index:3}
 .pol img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
 .pol figcaption{text-align:center;line-height:1.05;padding:8px 0 5px}
-.pol b{display:block;font-size:clamp(21px,2.7vw,32px);font-weight:400}
-.pol span{font-size:clamp(14px,1.4vw,17px)}
+.pol b{display:block;font-size:clamp(17px,2.2vw,27px);font-weight:700}
+.pol span{font-size:clamp(12px,1.15vw,14.5px);font-weight:600;line-height:1.15;display:block}
 .pol svg{position:absolute;width:44px;top:-22px;left:calc(50% - 22px)}
 figure{margin:0}
 /* tickets */
@@ -56,7 +57,7 @@ figure{margin:0}
 .towel{background:#fff;border-radius:14px;box-shadow:0 9px 0 rgba(23,50,77,.12)}
 .towel header{padding:30px 24px 26px;border-radius:14px 14px 0 0;background:repeating-linear-gradient(90deg,var(--a) 0 34px,var(--b) 34px 68px)}
 .towel header div{display:inline-block;background:#fff;border-radius:14px;padding:8px 18px;transform:rotate(-2deg)}
-.towel header p{font-size:22px;line-height:1.1}
+.towel header p{font-size:18px;line-height:1.1}
 .towel ol{padding:10px 24px 22px}
 .towel li{display:grid;grid-template-columns:62px 1fr;gap:14px;padding:15px 0}
 .shell-t{position:relative;height:56px;display:grid;place-items:center;font-weight:800;font-size:16px;padding-top:2px}
@@ -74,32 +75,59 @@ figure{margin:0}
 .ans b{display:block;font:400 44px/1.05 Shrikhand,serif;color:var(--hot)}
 .ans p{font-size:20px;line-height:1.25}
 /* money */
-.money{background:var(--sun)}
+.money{background:#ffc9a8}
 .mny{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:start}
 .it{display:flex;width:100%;align-items:center;gap:12px;background:#fff;border:0;border-radius:16px;padding:10px 16px;margin-bottom:9px;text-align:left}
 .it b{margin-left:auto;font-weight:800;white-space:nowrap}
 .it svg{width:32px;height:29px;flex:none}
-.it[aria-pressed=false]{background:#ffeaa3}.it[aria-pressed=false] svg{opacity:.3}.it[aria-pressed=false] span,.it[aria-pressed=false] b{text-decoration:line-through}
+.it[aria-pressed=false]{background:#ffe4d3}.it[aria-pressed=false] svg{opacity:.3}.it[aria-pressed=false] span,.it[aria-pressed=false] b{text-decoration:line-through}
 .it em{font-style:normal;font-weight:800;color:var(--hot);font-size:15px}
 .sum{background:var(--ink);color:#fff;border-radius:28px;padding:28px;position:sticky;top:20px}
 .sum .big{font-size:clamp(56px,8vw,82px);font-weight:800;line-height:1;color:var(--sun)}
 .sum dl{margin:16px 0 0}.sum dl div{display:flex;justify-content:space-between;padding:5px 0}.sum dd{margin:0;font-weight:800}
+/* postcards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:48px}
+.pc{background:#fff;padding:9px 9px 12px;border-radius:6px;box-shadow:0 8px 0 rgba(23,50,77,.12);rotate:var(--r);transition:rotate .3s,scale .3s}
+.pc:hover{rotate:0deg;scale:1.04}
+.pc img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:3px}
+.pc b{display:block;margin-top:8px;font-size:17px;line-height:1.2}.pc p{font-size:15.5px;line-height:1.3}
 /* food */
 .food{background:var(--mint)}
-.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 24px;margin-bottom:44px}
-.dish{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center}
-.dish svg{width:92px;height:92px}.dish:nth-child(even) svg{transform:rotate(8deg)}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:44px}
+.dish{background:#fff;border-radius:26px;overflow:hidden}
+.dish .ph{aspect-ratio:1;overflow:hidden;display:grid;place-items:center;background:#ffe98f}
+.dish .ph img{width:100%;height:100%;object-fit:cover;transition:scale .5s}.dish:hover .ph img{scale:1.08}
+.dish .ph svg{width:150px}
+.dish .tx{padding:16px 20px 20px}
+.try{display:inline-block;margin-top:9px;background:var(--sun);border-radius:9px;padding:2px 10px;font-weight:700;font-size:15.5px;line-height:1.35}
 .spots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 34px;margin-top:14px}
 .spots b{font-weight:800}
-/* bingo + pack */
+/* photo ideas */
+.poses{background:var(--sun)}
+.pz{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px}
+.shot{overflow:hidden;border-radius:24px;aspect-ratio:4/5}.shot .art{display:block;width:100%;height:100%;object-fit:cover;transition:scale .7s}.pose:hover .shot .art{scale:1.05}
+.pose h3{margin:12px 0 4px}.pose .say{font-size:16px;line-height:1.35;margin-top:7px;color:var(--hot)}
+.bob{animation:bob 1.5s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.45s)}
+.sway{animation:sway 2.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%;animation-delay:calc(var(--i,0)*-.7s)}
+.jump{animation:jump 1.3s cubic-bezier(.3,0,.4,1) infinite alternate;animation-delay:calc(var(--i)*-.12s)}
+.draw{stroke-dasharray:1;animation:draw 4s ease-in-out infinite alternate}
+/* bingo */
 .bingo{background:var(--pink)}
 .bingo h2{color:#fff;text-shadow:0 3px 0 var(--hot)}
-.bg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:780px}
-.sq{background:#fff;border:0;border-radius:20px;min-height:128px;padding:14px;font-weight:700;line-height:1.2;position:relative;overflow:hidden}
-.sq svg{position:absolute;inset:0;margin:auto;width:92px;opacity:0;transform:scale(2);transition:.25s}
-.sq[aria-pressed=true]{background:var(--sun)}.sq[aria-pressed=true] svg{opacity:.5;transform:rotate(-12deg)}
-.sq span{position:relative}
-.win{min-height:36px;margin-top:16px;font-size:27px;color:var(--ink)}
+.bg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sq{background:#fff;border:0;border-radius:26px;padding:0 0 16px;font-weight:700;font-size:18px;line-height:1.2;position:relative;transition:translate .2s,background .3s;display:flex;flex-direction:column}
+.sq:hover{translate:0 -5px}.sq:active{scale:.97}
+.sq .art{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:26px 26px 0 0}.sq .tri{display:grid;grid-template-columns:repeat(3,1fr);overflow:hidden}.tri img{width:100%;height:100%;object-fit:cover}
+.sq>span{padding:14px 14px 0;margin:auto;text-wrap:balance}
+.sq .ok{position:absolute;width:40%;left:30%;top:14%;opacity:0;scale:2.4;rotate:-40deg;transition:.35s cubic-bezier(.2,1.5,.4,1);pointer-events:none}
+.sq[aria-pressed=true]{background:var(--sun)}.sq[aria-pressed=true] .art{opacity:.45}
+.sq[aria-pressed=true] .ok{opacity:1;scale:1;rotate:-10deg}
+.fly{position:fixed;width:30px;pointer-events:none;z-index:50}
+.yay{animation:shake .7s}
+.win{min-height:44px;margin-top:20px;font-size:25px;line-height:1.3}
+/* scroll motion, only switched on when JS runs */
+.rv{opacity:0;translate:0 44px;transition:opacity .7s var(--d,0s),translate .8s var(--d,0s) cubic-bezier(.2,1.3,.4,1)}
+.rv.in{opacity:1;translate:0 0}
 .pack{background:var(--sand)}
 .pk{display:grid;grid-template-columns:1fr 1fr;gap:44px}
 .pk label{display:flex;gap:12px;padding:7px 0;cursor:pointer;align-items:flex-start}
@@ -109,13 +137,17 @@ figure{margin:0}
 .pk h3{margin-bottom:10px}
 a{color:inherit;font-weight:700}
 footer{background:var(--deep);color:#fff;padding:52px 0 40px;position:relative;font-size:15.5px}
-footer .hand{font-size:34px;line-height:1.1;margin-bottom:16px}
+footer .hand{font-size:28px;line-height:1.1;margin-bottom:16px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes swell{from{transform:translateX(-30px)}to{transform:translateX(30px) translateY(8px)}}
+@keyframes bob{to{transform:translateY(-9px)}}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes jump{from{transform:translateY(16px)}to{transform:translateY(-20px)}}
+@keyframes draw{0%{stroke-dashoffset:1}70%,to{stroke-dashoffset:0}}
 @keyframes shake{20%,60%{transform:rotate(-13deg)}40%,80%{transform:rotate(13deg)}}
-@media(max-width:860px){.hero .w,.days,.mg,.mny,.pk{grid-template-columns:1fr}.hero .w{padding-top:36px;gap:52px}.hero{padding-bottom:240px}.scene{height:220px}.tk,.dishes{grid-template-columns:1fr}.dishes{gap:20px}.spots{grid-template-columns:1fr}.sum{position:static}section{padding:48px 0 76px}.sun{right:-20%;top:150px}}
-@media(max-width:480px){.bg{gap:8px}.sq{min-height:112px;padding:8px;font-size:15px}.towel ol,.towel header{padding-left:16px;padding-right:16px}.ans{padding:16px;gap:14px}.ans b{font-size:36px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:860px){.hero .w,.days,.mg,.mny,.pk{grid-template-columns:1fr}.hero .w{padding-top:36px;gap:52px}.hero{padding-bottom:240px}.scene{height:220px}.tk{grid-template-columns:1fr}.dishes{grid-template-columns:1fr 1fr;gap:14px}.dish .tx{padding:12px 14px 16px}.dish h3{font-size:20px}.dish p{font-size:15.5px;line-height:1.35}.cards,.pz{grid-template-columns:1fr 1fr}.pz{gap:26px 16px}.spots{grid-template-columns:1fr}.sum{position:static}section{padding:48px 0 76px}.sun{right:-20%;top:150px}}
+@media(max-width:480px){.bg{gap:8px}.sq{font-size:14px;border-radius:18px;padding-bottom:10px}.sq>span{padding:8px 6px 0}.sq .art{border-radius:18px 18px 0 0}.pz{grid-template-columns:1fr 1fr;gap:26px 12px}.pose p{font-size:15.5px;line-height:1.35}.pose h3{font-size:21px}.cards{gap:12px}.towel ol,.towel header{padding-left:16px;padding-right:16px}.ans{padding:16px;gap:14px}.ans b{font-size:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -155,16 +187,17 @@ footer .hand{font-size:34px;line-height:1.1;margin-bottom:16px}
 <section class="plan" style="--c:var(--cream)"><div class="wave"></div><div class="w">
   <h2>Two days, one beach towel each</h2>
   <p class="lead">Saturday is about 30°C and sunny, Sunday about 27°C. If we’re late, we’re late. Only the last ferry won’t wait.</p>
+  <div class="cards" id="cards"></div>
   <div class="days" id="days"></div>
 </div></section>
 
 <section class="magic" style="--c:var(--lilac)"><div class="wave"></div><div class="w mg">
-  <button class="ask" id="ask" aria-label="Ask the magic shell"><svg viewBox="0 0 100 90" style="color:#ff5d7d"><use href="#shell"/><g fill="#17324d"><circle cx="39" cy="50" r="4.5"/><circle cx="61" cy="50" r="4.5"/></g><path d="M42 59q8 8 16 0" stroke="#17324d" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg></button>
+  <button class="ask" id="ask" aria-label="Ask the magic shell"><svg viewBox="0 0 100 90" style="color:#ff5d7d"><use href="#shell"/></svg></button>
   <div><h2>The magic shell decides</h2><p>No arguing for two days. Tap the shell and it picks one of us. The shell is always right.</p>
     <div class="ans" id="ans" aria-live="polite"><p>Go on, tap it. Somebody has to carry the bag.</p></div></div>
 </div></section>
 
-<section class="money" style="--c:var(--sun)"><div class="wave"></div><div class="w">
+<section class="money" style="--c:#ffc9a8"><div class="wave"></div><div class="w">
   <h2>How many shells is this?</h2>
   <p class="lead">Per person, in baht. Tap anything we want to skip and the total changes. Prices are approximate, so bring a little extra cash.</p>
   <div class="mny"><div id="items"></div>
@@ -173,15 +206,22 @@ footer .hand{font-size:34px;line-height:1.1;margin-bottom:16px}
 
 <section class="food" style="--c:var(--mint)"><div class="wave"></div><div class="w">
   <h2>Order three, share everything</h2>
-  <p class="lead">Three people means three different plates.</p>
+  <p class="lead">Six things to try, and where to find them.</p>
   <div class="dishes" id="dishes"></div>
   <h3>Where we’ll find it</h3>
   <div class="spots">
-    <p><b>Thepprasit Night Market.</b> Saturday dinner: street food and cheap shopping. Fri–Sun from 17:00.</p>
-    <p><b>Moom Aroi, Naklua.</b> Big seafood place by the sea, a few minutes from our hotel. Crab and grilled prawns.</p>
-    <p><b>Master Seafood, Central Pattaya.</b> Near Beach Road and open until late.</p>
-    <p><b>Jomtien Night Market.</b> Quieter, south of the city, lots of grilled food.</p>
+    <p><b>Thepprasit Night Market.</b> Saturday dinner. Go for the grilled squid, spicy sausages and sweets. Bring cash, about ฿250–400 each.</p>
+    <p><b>Moom Aroi, Naklua.</b> Sunday’s seafood feast, right on the sea at Soi Na Kluea 4. Grilled prawns, crab and oyster pancake, about ฿200–500 each. Come before sunset for a front table.</p>
+    <p><b>S’more Beach Café.</b> A glass café with mirrored corners that reflect the sea. Usually 9:00–18:00.</p>
+    <p><b>The Moment Pattaya.</b> A seaside café by day and a restaurant at night. Usually 11:00–23:00.</p>
   </div>
+  <p style="margin-top:16px">The two cafés are extras if we have time. Hours change, so check Google Maps first.</p>
+</div></section>
+
+<section class="poses" style="--c:var(--sun)"><div class="wave"></div><div class="w">
+  <h2>Photos we have to take</h2>
+  <p class="lead">Six poses for three people, with a caption ready to post.</p>
+  <div class="pz" id="pz"></div>
 </div></section>
 
 <section class="bingo" style="--c:var(--pink)"><div class="wave"></div><div class="w">
@@ -205,12 +245,14 @@ footer .hand{font-size:34px;line-height:1.1;margin-bottom:16px}
 <footer><div class="wave" style="--c:var(--deep)"></div><div class="w">
   <p class="hand">Take photos, leave the shells on the beach.</p>
   <p>Prices and times: <a href="https://asterofasia.com/blog/bangkok-to-pattaya-transport-guide.md">Aster of Asia</a>, <a href="https://www.pattayamail.com/latestnews/news/how-to-get-from-pattaya-to-koh-larn-ferry-times-prices-and-beach-guide-for-2026-561423">Pattaya Mail</a>, <a href="https://www.thethaipass.com/activities/thailand-pattaya/the-sanctuary-of-truth-pattaya">The Thai Pass</a> and Google Maps. Weather forecast as of 25 December.</p>
+  <p style="margin-top:8px">Food, cafés and photo spots: <a href="https://www.grab.com/th/blog/best-restaurants-in-pattaya/">Grab restaurants</a>, <a href="https://www.trazy.com/spot/3282/moom-aroi-restaurant-cafe">Trazy</a>, <a href="https://www.agoda.com/travel-guides/thailand/pattaya/feast-under-the-stars-at-thepprasit-night-market-pattaya">Agoda</a>, <a href="https://www.pattaya.com/explore/cafes">Pattaya.com cafés</a>, <a href="https://www.traveloka.com/en-th/explore/destination/travel-at-koh-larn/355562">Traveloka Koh Larn</a>.</p>
+  <p style="margin-top:8px">The pictures are AI illustrations, so the real places and plates will look a bit different.</p>
 </div></footer>
 
 <script>
 const $=i=>document.getElementById(i),sh=c=>`<svg viewBox="0 0 100 90" style="color:${c}" aria-hidden="true"><use href="#shell"/></svg>`,baht=n=>'฿'+n.toLocaleString('en');
 // The crew. To match a name to a different photo, swap the names here.
-const crew=[{n:'Thinzar',p:'crew-3.jpg',s:'captain of the pirates',c:'#ff5d7d'},{n:'Ki Shar',p:'crew-1.jpg',s:'found the best light',c:'#14b8c4'},{n:'Brownie',p:'crew-2.jpg',s:'official positive thinker',c:'#a77bf0'}];
+const crew=[{n:'Thinzar',p:'crew-3.jpg',s:'the bandana moment',c:'#ff5d7d'},{n:'Ki Shar',p:'crew-1.jpg',s:'always finds the light',c:'#14b8c4'},{n:'Brownie',p:'crew-2.jpg',s:'positive thinker',c:'#a77bf0'}];
 $('pics').innerHTML=crew.map((c,i)=>`<figure class="pol" style="--r:${[-5,2,5][i]}deg;--y:${[10,-12,14][i]}px">${sh(c.c)}<img src="${c.p}" alt="${c.n}"><figcaption class="hand"><b>${c.n}</b><span>${c.s}</span></figcaption></figure>`).join('');
 $('rays').innerHTML=Array.from({length:16},(_,i)=>`<path d="M200 50V18" transform="rotate(${i*22.5} 200 200)"/>`).join('');
 const go=Date.parse('2026-12-26T12:00+07:00'),end=Date.parse('2026-12-27T21:00+07:00');
@@ -237,6 +279,7 @@ const jobs=['carries the beach bag','orders the first plate of crab','takes the 
 let lastJob=-1;
 $('ask').onclick=()=>{const c=crew[Math.floor(Math.random()*3)];let j;do j=Math.floor(Math.random()*jobs.length);while(j===lastJob);lastJob=j;
 $('ask').classList.remove('go');void $('ask').offsetWidth;$('ask').classList.add('go');
+const o=$('ask').getBoundingClientRect();burst(o.left+o.width/2,o.top+o.height/2,12);
 $('ans').innerHTML=`<img src="${c.p}" alt=""><div><b>${c.n}</b><p>${jobs[j]}.</p></div>`};
 
 const items=[['Bus to Pattaya',200,1],['Hotel (฿900 ÷ 3)',300,1],['Food & drinks',1200],['Sanctuary of Truth',500],['Night out',500],['Koh Larn: ferries, rides, sunbed',300],['Rides around Pattaya',300],['Snacks & souvenirs',300],['Bus home',200]];
@@ -247,26 +290,57 @@ $('items').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=b
 
 const plate=(bg,x)=>`<svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="35" fill="${bg}"/>${x}</svg>`;
 const dishes=[
-['Grilled seafood','Crab, river prawns and squid, priced by weight.',plate('#fff','<ellipse cx="36" cy="41" rx="18" ry="12" fill="#ff5d4a"/><path d="M18 35c-6-4-8-12-4-16 2 4 6 6 8 8M54 35c6-4 8-12 4-16-2 4-6 6-8 8" stroke="#ff5d4a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M20 46l-8 6M23 50l-5 8M52 46l8 6M49 50l5 8" stroke="#ff5d4a" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="37" r="2.6" fill="#17324d"/><circle cx="42" cy="37" r="2.6" fill="#17324d"/><path d="M32 44q4 4 8 0" stroke="#17324d" stroke-width="2" fill="none" stroke-linecap="round"/>')],
+['Grilled seafood','Crab, river prawns and squid, priced by weight.',plate('#fff','<ellipse cx="36" cy="41" rx="18" ry="12" fill="#ff5d4a"/><path d="M18 35c-6-4-8-12-4-16 2 4 6 6 8 8M54 35c6-4 8-12 4-16-2 4-6 6-8 8" stroke="#ff5d4a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M20 46l-8 6M23 50l-5 8M52 46l8 6M49 50l5 8" stroke="#ff5d4a" stroke-width="3" stroke-linecap="round"/>')],
 ['Hoi tod','Crispy oyster or mussel omelette with sriracha.',plate('#ffe98f','<ellipse cx="33" cy="40" rx="23" ry="15" fill="#17324d"/><ellipse cx="33" cy="38" rx="18" ry="10" fill="#ffb52e"/><g fill="#fff3c4"><circle cx="26" cy="36" r="3"/><circle cx="36" cy="41" r="3"/><circle cx="41" cy="35" r="2.5"/></g><path d="M55 37h12" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>')],
 ['Squid on a stick','Pla muek yang with spicy sauce, for walking and snacking.',plate('#ffd3dc','<path d="M36 5v62" stroke="#8a5a32" stroke-width="3"/><path d="M36 10c10 0 14 12 14 24H22c0-12 4-24 14-24Z" fill="#f59a6a"/><path d="M26 34v18M32 34v22M40 34v22M46 34v18" stroke="#e07f4e" stroke-width="4" stroke-linecap="round"/>')],
 ['Som tam','Say “phet nit noi” for only a little spicy.',plate('#fff','<path d="M12 40h48c-2 16-12 20-24 20S14 56 12 40Z" fill="#ff5d7d"/><path d="M18 39l14-13M27 39l16-17M38 39l13-13M23 30l22 9" stroke="#6cc45a" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="33" r="5" fill="#ff5d4a"/>')],
 ['Mango sticky rice','Sweet mango and coconut rice, always room for it.',plate('#fff0b8','<ellipse cx="36" cy="48" rx="26" ry="10" fill="#fff"/><ellipse cx="26" cy="41" rx="13" ry="9" fill="#fff" stroke="#e9dcc0" stroke-width="2"/><path d="M36 46c0-14 10-22 20-20 4 10-4 22-20 20Z" fill="#ffa51f"/>')],
 ['Coconut ice cream','In the shell, on Koh Larn, feet in the sand.',plate('#bdf0f2','<circle cx="29" cy="28" r="9" fill="#fff"/><circle cx="43" cy="27" r="9" fill="#ffc4cf"/><path d="M15 34h42c0 16-9 25-21 25S15 50 15 34Z" fill="#7a4a24"/><path d="M50 10 42 28" stroke="#ff5d7d" stroke-width="3.5" stroke-linecap="round"/>')]];
-$('dishes').innerHTML=dishes.map(([n,p,s])=>`<div class="dish">${s}<div><h3>${n}</h3><p>${p}</p></div></div>`).join('');
+const tryAt=[['seafood','Moom Aroi, Sunday 16:00'],['hoitod','Thepprasit Night Market'],['squid','Thepprasit Night Market'],['somtam','Lunch on Koh Larn'],['mango','Thepprasit Night Market'],['coco','Koh Larn beach']];
+// Illustrations available as <key>.jpg
+const photos={'p-jump':1,'p-shadow':1,'p-walk':1,'p-temple':1,'p-night':1,'p-sand':1,'seafood':1,'hoitod':1,'squid':1,'somtam':1,'mango':1,'coco':1,'b-shell':1,'view':1,'larn':1,'b-dog':1,'b-bus':1,'sanct':1};
+$('dishes').innerHTML=dishes.map(([n,p,s],i)=>{const[k,w]=tryAt[i];return`<article class="dish"><div class="ph">${photos[k]?`<img src="${k}.jpg" alt="${n}" loading="lazy">`:s}</div><div class="tx"><h3>${n}</h3><p>${p}</p><span class="try">Try it: ${w}</span></div></article>`}).join('');
+const places=[['sanct','Sanctuary of Truth','Saturday 15:30'],['view','The bay from the viewpoint','Saturday sunset'],['p-night','Walking Street','Saturday night'],['larn','Koh Larn','All Sunday']].filter(p=>photos[p[0]]);
+$('cards').innerHTML=places.map(([k,n,w],i)=>`<figure class="pc" style="--r:${[-3,2,-2,3][i]}deg"><img src="${k}.jpg" alt="${n}" loading="lazy"><b>${n}</b><p>${w}</p></figure>`).join('');
+
+// Simple moving beach scenes, used wherever there is no photo
+const scene=(bg,x)=>`<svg class="art" viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="240" fill="${bg}"/>${x}</svg>`;
+const wv=(y,c,b)=>`<path class="swell ${b||''}" d="M-60 ${y}q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0V260H-60Z" fill="${c}"/>`,shore=wv(112,'#4fd3d6')+wv(138,'#14b8c4','b')+'<path d="M0 190q80-22 160-6t140-10v66H0Z" fill="#fff"/><path d="M0 197q80-22 160-6t140-10v59H0Z" fill="#ffe0a0"/>';
+const art={beach:scene('#bdf0f2','<circle cx="236" cy="52" r="26" fill="#fff0a8"/>'+shore),
+sunset:scene('#ff9a6b','<circle cx="150" cy="122" r="58" fill="#ffe08a"/>'+wv(134,'#c9506d')+wv(166,'#7d2f5c','b')),
+night:scene('#2b2158',[24,72,120,168,216,264].map((x,i)=>`<circle class="bob" style="--i:${i}" cx="${x}" cy="${60+(i%2)*16}" r="9" fill="${['#ffd23f','#ff5d7d','#4fd3d6'][i%3]}"/>`).join('')+wv(168,'#3d2f78')+wv(196,'#ff5d7d','b')),
+sand:scene('#ffe0a0','<path class="swell" d="M-60-20H360V58q-30 20-60 0t-60 0-60 0-60 0-60 0-60 0-60 0Z" fill="#14b8c4" stroke="#fff" stroke-width="7"/><g class="hand" font-size="29" text-anchor="middle" fill="#a8742c"><text x="150" y="122">Thinzar</text><text x="150" y="158">Ki Shar</text><text x="150" y="194">Brownie</text></g>'),
+shell:scene('#ffe0a0','<path class="swell" d="M-60-20H360V58q-30 20-60 0t-60 0-60 0-60 0-60 0-60 0-60 0Z" fill="#14b8c4" stroke="#fff" stroke-width="7"/><g style="color:#ff8fa8"><use href="#shell" x="98" y="104" width="104" height="94"/></g>'),
+sign:scene('#8fdcf5','<path d="M0 240V160Q150 90 300 160v80Z" fill="#2f8f6b"/><g font-family="Baloo 2" font-weight="800" font-size="36" fill="#fff" text-anchor="middle"><text x="150" y="172">PATTAYA</text></g>'+wv(206,'#14b8c4'))};
+const pic=(k,a)=>photos[k]?`<img class="art" src="${k}.jpg" alt="" loading="lazy">`:art[a];
+const poses=[
+['p-jump','beach','The jump','Phone low on the sand, burst mode on. Jump on “three”, not after it.','Samae Beach, Sunday','Gravity is on holiday too.'],
+['p-shadow','sunset','Sunset silhouette','Stand between the sun and the camera, then tap the sky so we go dark. Turn sideways and hold hands.','Pattaya Viewpoint, 17:45','Three shadows, one sunset.'],
+['p-walk','beach','Walking away','Walk along the water, hair loose, not looking back. Film it, then pick the best frame.','Tawaen or Samae Beach','Nobody knows where we’re going.'],
+['p-temple','sunset','Temple portrait','Covered shoulders, long skirt, soft smile. Stand in a doorway and shoot from low down.','Sanctuary of Truth, 15:30','Dressed for the architecture.'],
+['p-night','night','Neon and flash','Flash on, neon behind, laughing at something off camera.','Walking Street, Saturday','Blurry means it was fun.'],
+['p-sand','sand','Names in the sand','Draw a heart, write our names in it, then shoot straight down with our toes in the frame.','Koh Larn, before the ferry','We were here.']];
+$('pz').innerHTML=poses.map(([k,a,t,h,w,c])=>`<article class="pose"><div class="shot">${pic(k,a)}</div><h3>${t}</h3><p>${h}</p><span class="try" style="background:#fff">${w}</span><p class="say hand">“${c}”</p></article>`).join('');
 
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch{return[]}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-const sq=['All three of us in one photo','Find a pretty seashell','Photo with the Pattaya City sign','Eat something on a stick','Brownie, Ki Shar and Thinzar jump in the sea','Make a new friend (dogs count)','Sing on the bus','Watch the sunset without phones','Write our names in the sand'];
+const sq=['All three of us in one photo','Find a pretty seashell','Photo with the Pattaya City sign','Eat something on a stick','Swim, all three of us','Make a new friend (dogs count)','Sing on the bus','Watch the sunset without phones','Write our names in the sand'];
 let done=new Set(store.get('bingo'));
-$('bg').innerHTML=sq.map((s,i)=>`<button class="sq" data-i="${i}" aria-pressed="${done.has(i)}">${sh('#ff5d7d')}<span>${s}</span></button>`).join('');
+const arts=[`<div class="art tri">${crew.map(c=>`<img src="${c.p}" alt="">`).join('')}</div>`,pic('b-shell','shell'),pic('view','sign'),pic('squid','night'),pic('larn','beach'),pic('b-dog','beach'),pic('b-bus','night'),pic('p-shadow','sunset'),pic('p-sand','sand')];
+$('bg').innerHTML=sq.map((s,i)=>`<button class="sq" data-i="${i}" aria-pressed="${done.has(i)}">${arts[i]}<span>${s}</span>${sh('#ff5d7d').replace('<svg','<svg class="ok"')}</button>`).join('');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function burst(x,y,n){if(calm)return;for(let k=0;k<n;k++){const d=document.createElement('div');d.className='fly';d.innerHTML=sh(['#ff5d7d','#ffd23f','#14b8c4','#a77bf0','#fff'][k%5]);d.style.left=x-15+'px';d.style.top=y-15+'px';document.body.append(d);const a=Math.random()*6.28,r=70+Math.random()*(n*7);
+d.animate([{transform:'scale(.3)',opacity:1},{transform:`translate(${Math.cos(a)*r}px,${Math.sin(a)*r-60}px) rotate(${a*90}deg)`,opacity:1,offset:.55},{transform:`translate(${Math.cos(a)*r*1.15}px,${Math.sin(a)*r+190}px) rotate(${a*170}deg)`,opacity:0}],{duration:1100+Math.random()*500,easing:'cubic-bezier(.2,.7,.5,1)'}).onfinish=()=>d.remove()}}
 const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
 function win(){$('win').textContent=done.size===9?'Full board! We are legends.':lines.some(l=>l.every(i=>done.has(i)))?'BINGO! Coconut ice cream time.':''}
-$('bg').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;done.has(i)?done.delete(i):done.add(i);b.setAttribute('aria-pressed',done.has(i));store.set('bingo',[...done]);win()};win();
+$('bg').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;done.has(i)?done.delete(i):done.add(i);b.setAttribute('aria-pressed',done.has(i));store.set('bingo',[...done]);const had=$('win').textContent;win();if(done.has(i)){const q=b.getBoundingClientRect(),w=$('win').textContent&&$('win').textContent!==had;burst(q.left+q.width/2,q.top+q.height/3,w?34:10);if(w){$('bg').classList.remove('yay');void $('bg').offsetWidth;$('bg').classList.add('yay')}}};win();
 
 const pack=['Swimwear, flip-flops and a quick-dry towel','Sunscreen, sunglasses and a hat','Clothes that cover shoulders and knees, for the Sanctuary','A light jacket for Sunday night (about 19°C)','Power bank and a dry bag for phones','Cash','Bus ticket'];
 const pd=new Set(store.get('pack'));
 $('pack').innerHTML=pack.map((p,i)=>`<label><input type="checkbox" data-i="${i}" ${pd.has(i)?'checked':''}><span>${p}</span></label>`).join('');
 $('pack').onchange=e=>{const i=+e.target.dataset.i;e.target.checked?pd.add(i):pd.delete(i);store.set('pack',[...pd])};
+
+if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.classList.remove('rv','in'),1700)}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('section h2,.lead,.t,.pc,.towel li,.ask,.ans,.it,.sum,.dish,.spots p,.pose,.sq,#pack label,.know li').forEach(el=>{const n=[...el.parentNode.children].indexOf(el);el.style.setProperty('--d',(n%3)*.09+'s');el.classList.add('rv');io.observe(el)})}
 </script>
 </body>
 </html>
